@@ -1,10 +1,9 @@
-#include "basics_capstone/inverse_kinematics.hpp"
-
 #include <algorithm>
 #include <cmath>
 #include <cstdio>
 #include <iostream>
 
+#include "basics_capstone/inverse_kinematics.hpp"
 #include "basics_capstone/math_utils.hpp"
 #include "basics_capstone/user_interface.hpp"
 
