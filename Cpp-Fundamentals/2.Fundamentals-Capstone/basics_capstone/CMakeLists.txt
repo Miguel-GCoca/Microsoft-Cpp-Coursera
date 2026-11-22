@@ -9,7 +9,6 @@ add_executable(capstone
     src/inverse_kinematics.cpp
     src/math_utils.cpp
     src/user_interface.cpp
-    src/utility_functions.cpp
     src/pid_simulator.cpp
     src/kalman_filter.cpp
 )

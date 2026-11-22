@@ -10,10 +10,9 @@ void displayMenu() {
     std::cout << "1. 3-DOF IK Calculator" << std::endl;
     std::cout << "2. Plant + PID Controller" << std::endl;
     std::cout << "3. Wheel Encoder Kalman Filter" << std::endl;
-    std::cout << "4. Utility Function 4" << std::endl;
-    std::cout << "5. Exit" << std::endl;
+    std::cout << "4. Exit" << std::endl;
     std::cout << "=========================================" << std::endl;
-    std::cout << "Enter your choice (1-5): ";
+    std::cout << "Enter your choice (1-4): ";
 }
 
 /**
